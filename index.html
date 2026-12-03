@@ -1,31 +1,184 @@
 <!doctype html>
-<html lang="zh-Hans">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="referrer" content="no-referrer">
-<title>汉字神兽 Hanzumio</title>
-<link rel="stylesheet" href="style.css">
+<title>Hanzumio – Learn Chinese App for the New HSK 1–9 (HSK 3.0)</title>
+<meta name="description" content="Learn Chinese from zero to HSK 9: about 11,000 new HSK (HSK 3.0) words, 3,000 characters and 880 grammar points, with Simplified and Traditional side by side.">
+<link rel="canonical" href="https://wangjiaqi78910.github.io/hanzumio/">
+<link rel="alternate" hreflang="en" href="https://wangjiaqi78910.github.io/hanzumio/">
+<link rel="alternate" hreflang="zh-Hans" href="https://wangjiaqi78910.github.io/hanzumio/zh/">
+<link rel="alternate" hreflang="zh-Hant" href="https://wangjiaqi78910.github.io/hanzumio/zh-hant/">
+<link rel="alternate" hreflang="ko" href="https://wangjiaqi78910.github.io/hanzumio/ko/">
+<link rel="alternate" hreflang="ja" href="https://wangjiaqi78910.github.io/hanzumio/ja/">
+<link rel="alternate" hreflang="vi" href="https://wangjiaqi78910.github.io/hanzumio/vi/">
+<link rel="alternate" hreflang="th" href="https://wangjiaqi78910.github.io/hanzumio/th/">
+<link rel="alternate" hreflang="id" href="https://wangjiaqi78910.github.io/hanzumio/id/">
+<link rel="alternate" hreflang="es" href="https://wangjiaqi78910.github.io/hanzumio/es/">
+<link rel="alternate" hreflang="pt" href="https://wangjiaqi78910.github.io/hanzumio/pt/">
+<link rel="alternate" hreflang="fr" href="https://wangjiaqi78910.github.io/hanzumio/fr/">
+<link rel="alternate" hreflang="de" href="https://wangjiaqi78910.github.io/hanzumio/de/">
+<link rel="alternate" hreflang="ru" href="https://wangjiaqi78910.github.io/hanzumio/ru/">
+<link rel="alternate" hreflang="ar" href="https://wangjiaqi78910.github.io/hanzumio/ar/">
+<link rel="alternate" hreflang="x-default" href="https://wangjiaqi78910.github.io/hanzumio/">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#fbf7ec" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121814" media="(prefers-color-scheme: dark)">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="apple-itunes-app" content="app-id=6817229454">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Hanzumio">
+<meta property="og:title" content="Hanzumio – Learn Chinese App for the New HSK 1–9 (HSK 3.0)">
+<meta property="og:description" content="Learn Chinese from zero to HSK 9: about 11,000 new HSK (HSK 3.0) words, 3,000 characters and 880 grammar points, with Simplified and Traditional side by side.">
+<meta property="og:url" content="https://wangjiaqi78910.github.io/hanzumio/">
+<meta property="og:image" content="https://wangjiaqi78910.github.io/hanzumio/assets/img/og_en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Hanzumio app icon with two real app screens: the nine HSK levels and a vocabulary card">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="zh_TW">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="vi_VN">
+<meta property="og:locale:alternate" content="th_TH">
+<meta property="og:locale:alternate" content="id_ID">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta property="og:locale:alternate" content="ar_AR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/landing.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "MobileApplication",
+ "name": "Hanzumio: Chinese & Guardians",
+ "alternateName": [
+  "Hanzumio",
+  "汉字神兽 Hanzumio",
+  "漢字神獸 Hanzumio"
+ ],
+ "description": "Learn Chinese from zero to HSK 9: about 11,000 new HSK (HSK 3.0) words, 3,000 characters and 880 grammar points, with Simplified and Traditional side by side.",
+ "url": "https://wangjiaqi78910.github.io/hanzumio/",
+ "inLanguage": [
+  "zh-Hans",
+  "en",
+  "ko"
+ ],
+ "image": "https://wangjiaqi78910.github.io/hanzumio/assets/img/icon-512.jpg",
+ "screenshot": [
+  "https://wangjiaqi78910.github.io/hanzumio/assets/img/shots/en_01_home.jpg",
+  "https://wangjiaqi78910.github.io/hanzumio/assets/img/shots/en_02_hsk_level.jpg",
+  "https://wangjiaqi78910.github.io/hanzumio/assets/img/shots/en_03_vocab_card.jpg",
+  "https://wangjiaqi78910.github.io/hanzumio/assets/img/shots/en_04_daily_challenge.jpg",
+  "https://wangjiaqi78910.github.io/hanzumio/assets/img/shots/en_05_town.jpg"
+ ],
+ "operatingSystem": "iOS, Android",
+ "applicationCategory": "EducationalApplication",
+ "offers": [
+  {
+   "@type": "Offer",
+   "price": "0.99",
+   "priceCurrency": "USD",
+   "url": "https://apps.apple.com/app/id6817229454",
+   "availability": "https://schema.org/InStock"
+  },
+  {
+   "@type": "Offer",
+   "price": "0.99",
+   "priceCurrency": "USD",
+   "url": "https://play.google.com/store/apps/details?id=com.hanzumio.app",
+   "availability": "https://schema.org/InStock"
+  }
+ ],
+ "sameAs": [
+  "https://apps.apple.com/app/id6817229454",
+  "https://play.google.com/store/apps/details?id=com.hanzumio.app"
+ ]
+}
+</script>
 </head>
 <body>
-<header><nav class="site"><a href="index.html" aria-current="page">Hanzumio</a> <a href="privacy.html">隐私政策 · Privacy · 개인정보</a> <a href="support.html">支持 · Support · 지원</a></nav></header>
-<main>
-<section lang="zh-Hans">
-<h1>汉字神兽 Hanzumio</h1>
-<p>和九只神兽一起学汉字。独立应用，与 CLEC/CTI 无关。</p>
-<p><a href="privacy.html#zh">隐私政策</a> · <a href="support.html#zh">支持</a></p>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+<div class="wrap top-in">
+<a class="brand" href="./"><img src="assets/img/icon-192.png" width="36" height="36" alt=""><span>Hanzumio</span></a>
+<details class="langs"><summary><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span class="sr">Language: </span>English</summary>
+<ul class="langlist"><li><a href="./" hreflang="en" lang="en" aria-current="page">English</a></li><li><a href="zh/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="ko/" hreflang="ko" lang="ko">한국어</a></li><li><a href="ja/" hreflang="ja" lang="ja">日本語</a></li><li><a href="vi/" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="th/" hreflang="th" lang="th">ไทย</a></li><li><a href="id/" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="es/" hreflang="es" lang="es">Español</a></li><li><a href="pt/" hreflang="pt" lang="pt">Português</a></li><li><a href="fr/" hreflang="fr" lang="fr">Français</a></li><li><a href="de/" hreflang="de" lang="de">Deutsch</a></li><li><a href="ru/" hreflang="ru" lang="ru">Русский</a></li><li><a href="ar/" hreflang="ar" lang="ar">العربية</a></li></ul>
+</details>
+</div>
+</header>
+<main id="main">
+<section class="hero wrap">
+<div class="hero-text">
+<p class="kicker">New HSK (HSK 3.0) · Levels 1–9 · iPhone &amp; Android</p>
+<h1>Learn Chinese from HSK 1 to HSK 9, one guardian at a time</h1>
+<p class="lead">Hanzumio puts all nine levels of the new HSK into one app. Each level has its own guardian from Chinese legend and culture who voices short dialogues, and study cards and practice questions show Simplified and Traditional characters side by side. No Chinese is needed to start.</p>
+<div class="stores">
+  <a class="store ios" href="https://apps.apple.com/app/id6817229454" aria-label="Hanzumio on the App Store"><small>For iPhone</small><span>App Store</span></a>
+</div>
+<p class="price">One-time purchase · No subscription · No in-app purchases · No ads · No account</p>
+<div class="ui-note" role="note"><strong>Interface languages: Chinese, English, Korean</strong>The app&#x27;s interface is in Chinese (Simplified), English and Korean. Meanings and translations are shown in English, or in Korean with the Korean interface.</div>
+</div>
+<figure class="hero-media">
+<video controls preload="none" playsinline width="540" height="960" poster="assets/img/cover_en.jpg" aria-label="39-second preview of the Hanzumio app" aria-describedby="vcap">
+<source src="assets/video/hanzumio_preview_en.mp4" type="video/mp4">
+<a href="assets/video/hanzumio_preview_en.mp4">Download the 39-second preview video (MP4)</a>
+</video>
+<figcaption id="vcap">A 39-second preview made from real app screens: guardian dialogues, Repeat after, Tone Flight, Simplified and Traditional, Life Town and HSK 5–9 word practice. The guardian voices are AI-synthesized.</figcaption>
+</figure>
 </section>
-<section lang="en">
-<h2>Hanzumio</h2>
-<p>Learn Chinese characters with nine guardians. An independent app, not affiliated with CLEC or CTI.</p>
-<p><a href="privacy.html#en">Privacy Policy</a> · <a href="support.html#en">Support</a></p>
+<section class="stats wrap" aria-label="New HSK (HSK 3.0) · Levels 1–9 · iPhone &amp; Android">
+<ul><li><b>9</b><span>levels, one guardian each</span></li><li><b>≈11,000</b><span>words</span></li><li><b>≈3,000</b><span>characters</span></li><li><b>≈880</b><span>grammar points</span></li></ul>
 </section>
-<section lang="ko">
-<h2>Hanzumio(汉字神兽)</h2>
-<p>아홉 신수와 함께 한자를 배워요. 독립 앱이며 CLEC/CTI와 관련이 없습니다.</p>
-<p><a href="privacy.html#ko">개인정보 처리방침</a> · <a href="support.html#ko">지원</a></p>
+<section class="block wrap" id="features" aria-labelledby="h-features">
+<h2 id="h-features">Everything in one app</h2>
+<ul class="grid"><li><h3>All nine levels</h3><p>From your very first words at HSK 1 to advanced HSK 9: about 11,000 words, 3,000 characters and 880 grammar points on study cards. Open any level at any time.</p></li><li><h3>Simplified and Traditional, side by side</h3><p>Study cards and practice questions show both scripts together, so you learn to read Chinese written either way.</p></li><li><h3>Mini dialogues with audio</h3><p>Many vocabulary and grammar cards have a short question-and-answer conversation, and many words and lines can be heard in a guardian&#x27;s voice. Tap Help me for pinyin and meanings.</p></li><li><h3>Daily Challenge</h3><p>HSK 1–4: listen to a short guardian dialogue first, then answer the questions. HSK 5–9: pick the word that fits the sentence. Help me adds pinyin with one tap and the translation with the next.</p></li><li><h3>Repeat after, with tone feedback</h3><p>Say an HSK 1–4 dialogue line after the guardian. The app follows your pitch on the phone and lights up each syllable whose tone matches.</p></li><li><h3>Life Town and four games</h3><p>22 everyday places with picture words and short guardian dialogues, plus Tone Flight, Guardian Wishes, Guardian Run and Stages with HSK 1–3 words.</p></li><li><h3>Review and search</h3><p>Cards you saved and your Daily Challenge mistakes, in five tabs. Search all nine levels by Chinese, pinyin, English or Korean.</p></li><li><h3>Offline and private</h3><p>HSK 1–6 recordings and all learning content are inside the app. No account, no ads, no tracking; your progress is stored on your device.</p></li></ul>
+</section>
+<section class="block guardians" id="guardians" aria-labelledby="h-guardians">
+<div class="wrap">
+<h2 id="h-guardians">Nine levels, nine guardians</h2>
+<p class="intro">The new HSK has three stages and nine levels. In Hanzumio, each level has its own guardian from Chinese legend and culture, from the Koi at HSK 1 to an owl-shaped bronze vessel at HSK 9.</p>
+<div class="stages"><div class="stage"><h3>Elementary · HSK 1–3</h3><ol start="1"><li><span class="lv">HSK 1</span><span class="gz"><span lang="zh-Hans">锦鲤</span><span class="py" lang="zh-Latn-pinyin">jǐnlǐ</span></span><span class="gl">Koi</span></li><li><span class="lv">HSK 2</span><span class="gz"><span lang="zh-Hans">麒麟</span><span class="py" lang="zh-Latn-pinyin">qílín</span></span><span class="gl">Qilin</span></li><li><span class="lv">HSK 3</span><span class="gz"><span lang="zh-Hans">凤凰</span><span class="py" lang="zh-Latn-pinyin">fènghuáng</span></span><span class="gl">Phoenix</span></li></ol></div><div class="stage"><h3>Intermediate · HSK 4–6</h3><ol start="4"><li><span class="lv">HSK 4</span><span class="gz"><span lang="zh-Hans">仙鹤</span><span class="py" lang="zh-Latn-pinyin">xiānhè</span></span><span class="gl">Crane</span></li><li><span class="lv">HSK 5</span><span class="gz"><span lang="zh-Hans">朱雀</span><span class="py" lang="zh-Latn-pinyin">zhūquè</span></span><span class="gl">Vermilion Bird</span></li><li><span class="lv">HSK 6</span><span class="gz"><span lang="zh-Hans">白虎</span><span class="py" lang="zh-Latn-pinyin">báihǔ</span></span><span class="gl">White Tiger</span></li></ol></div><div class="stage"><h3>Advanced · HSK 7–9</h3><ol start="7"><li><span class="lv">HSK 7</span><span class="gz"><span lang="zh-Hans">玄武</span><span class="py" lang="zh-Latn-pinyin">xuánwǔ</span></span><span class="gl">Black Tortoise</span></li><li><span class="lv">HSK 8</span><span class="gz"><span lang="zh-Hans">青龙</span><span class="py" lang="zh-Latn-pinyin">qīnglóng</span></span><span class="gl">Azure Dragon</span></li><li><span class="lv">HSK 9</span><span class="gz"><span lang="zh-Hans">鸮尊</span><span class="py" lang="zh-Latn-pinyin">xiāozūn</span></span><span class="gl">Fu Hao Owl Zun, an owl-shaped bronze vessel</span></li></ol></div></div>
+</div>
+</section>
+<section class="block wrap" id="screens" aria-labelledby="h-screens">
+<h2 id="h-screens">Real screens from the app</h2>
+
+<ul class="strip"><li><figure><img src="assets/img/shots/en_01_home.jpg" width="540" height="767" loading="lazy" decoding="async" alt="Hanzumio home screen with nine HSK level cards, each showing its guardian"><figcaption>Home: nine levels, nine guardians</figcaption></figure></li><li><figure><img src="assets/img/shots/en_02_hsk_level.jpg" width="540" height="767" loading="lazy" decoding="async" alt="HSK 3 level page: Phoenix Challenge, Vocabulary, Characters and Grammar"><figcaption>HSK 3 level page with the Phoenix</figcaption></figure></li><li><figure><img src="assets/img/shots/en_03_vocab_card.jpg" width="540" height="767" loading="lazy" decoding="async" alt="HSK 3 vocabulary card for the word 矮 with a question-and-answer conversation in Simplified and Traditional"><figcaption>Vocabulary card with a short conversation</figcaption></figure></li><li><figure><img src="assets/img/shots/en_04_daily_challenge.jpg" width="540" height="767" loading="lazy" decoding="async" alt="Daily Challenge question at HSK 5: choose the word that fits a sentence shown in Simplified and Traditional"><figcaption>Daily Challenge: HSK 5 word practice</figcaption></figure></li><li><figure><img src="assets/img/shots/en_05_town.jpg" width="540" height="767" loading="lazy" decoding="async" alt="Life Town route map with six stops and everyday places such as a fruit shop and a diner"><figcaption>Life Town: the Guardian Bus</figcaption></figure></li></ul>
+</section>
+<section class="block wrap faq" id="faq" aria-labelledby="h-faq">
+<h2 id="h-faq">Questions</h2>
+<details><summary>What is HSK 3.0, the new HSK?</summary><div><p>HSK 3.0 is the common name for the new nine-level HSK. It follows the Chinese Proficiency Grading Standards for International Chinese Language Education published in 2021, which group Chinese into three stages: elementary (HSK 1–3), intermediate (HSK 4–6) and advanced (HSK 7–9), with lists of words, characters and grammar. Hanzumio is organised by these nine levels. For exam dates and the current test syllabus, please check the official HSK website.</p></div></details><details><summary>Which levels does Hanzumio cover? Can I start from zero?</summary><div><p>All nine levels, from HSK 1 to HSK 9. No Chinese is needed to start at HSK 1, and you can open any level at any time, so you can also go straight to the level you are studying.</p></div></details><details><summary>Does it work offline?</summary><div><p>Yes. HSK 1–6 recordings and all learning content are inside the app. Before you first study a level of HSK 7–9, you download that level's recordings once in the app (about 160–180 MB each). After that, they work offline too.</p></div></details><details><summary>How much does it cost?</summary><div><p>Hanzumio is a one-time purchase: US$0.99 in the United States; the price for your country is shown in the App Store or on Google Play. It includes all nine levels, Life Town and the games. There is no subscription, no in-app purchase and no advertising.</p></div></details><details><summary>Which languages does the app use?</summary><div><p>The interface is in Chinese (Simplified), English and Korean. It follows your phone's language at first (other languages open in English) and can be switched on Home. Meanings and translations are in English, or in Korean with the Korean interface.</p></div></details><details><summary>Can I learn Traditional Chinese characters?</summary><div><p>Yes. Study cards and practice questions show Traditional characters next to Simplified ones, so you can read both. The Chinese interface itself (buttons and menus) is in Simplified Chinese.</p></div></details><details><summary>Who voices the guardians?</summary><div><p>The guardian voices are AI-synthesized. Some dialogue lines were reviewed by a person, the other clips by automatic checks. The Vermilion Bird speaks with a Taiwanese accent. A sentence without a recording stays silent and shows pinyin.</p></div></details><details><summary>Is Hanzumio an official HSK app?</summary><div><p>No. HSK is used only to describe the level of the content. Hanzumio is an independent app and is not affiliated with or endorsed by the HSK organisers (CLEC or CTI).</p></div></details><details><summary>Where is Hanzumio available?</summary><div><p>On the App Store for iPhone and on Google Play for Android, in most countries and regions. The App Store version is currently not available in France or mainland China.</p></div></details><details><summary>What happens to my data?</summary><div><p>Hanzumio needs no account and has no ads, analytics or tracking. Your progress is stored on your device; your phone's own system backup may keep a copy. The microphone is used only for Repeat after and Tone Flight; the sound is processed on your phone and is not saved or uploaded unless you choose to share a clip yourself. The privacy policy has the details.</p></div></details>
+</section>
+<section class="block wrap cta" aria-labelledby="h-cta">
+<h2 id="h-cta">Start at HSK 1, or at your own level</h2>
+<p>One purchase includes all nine levels, Life Town and the games.</p>
+<div class="stores">
+  <a class="store ios" href="https://apps.apple.com/app/id6817229454" aria-label="Hanzumio on the App Store"><small>For iPhone</small><span>App Store</span></a>
+</div>
 </section>
 </main>
-<footer><p>汉字神兽 Hanzumio · <a href="mailto:wangjiaqi@ewhain.net">wangjiaqi@ewhain.net</a></p></footer>
+<footer class="foot">
+<div class="wrap">
+<nav aria-label="Hanzumio">
+<a href="https://wangjiaqi78910.github.io/hanzumio/privacy.html#en">Privacy policy (iOS)</a>
+<a href="https://wangjiaqi78910.github.io/hanzumio/android-privacy.html#en-US">Privacy policy (Android)</a>
+<a href="https://wangjiaqi78910.github.io/hanzumio/support.html#en">Support</a>
+</nav>
+<p>HSK is used only to describe the level of the content. Hanzumio is an independent app, not affiliated with or endorsed by the HSK organisers (CLEC or CTI).</p>
+<p>The guardian voices in the app are AI-synthesized.</p>
+<p>App Store is a service mark of Apple Inc. iPhone is a trademark of Apple Inc. Google Play and Android are trademarks of Google LLC.</p>
+<h2>This page in other languages</h2>
+<ul class="all"><li><a href="./" hreflang="en" lang="en" aria-current="page">English</a></li><li><a href="zh/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="ko/" hreflang="ko" lang="ko">한국어</a></li><li><a href="ja/" hreflang="ja" lang="ja">日本語</a></li><li><a href="vi/" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="th/" hreflang="th" lang="th">ไทย</a></li><li><a href="id/" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="es/" hreflang="es" lang="es">Español</a></li><li><a href="pt/" hreflang="pt" lang="pt">Português</a></li><li><a href="fr/" hreflang="fr" lang="fr">Français</a></li><li><a href="de/" hreflang="de" lang="de">Deutsch</a></li><li><a href="ru/" hreflang="ru" lang="ru">Русский</a></li><li><a href="ar/" hreflang="ar" lang="ar">العربية</a></li></ul>
+<p>© 2026 Hanzumio</p>
+</div>
+</footer>
 </body>
 </html>
+<!-- 审核 2026-12-03 (review): text re-checked against the store listings submitted 2026-12-01. Changed: Help me = pinyin + meanings on cards, pinyin then translation in Daily Challenge; progress 'stored on your device' (no 'only'), FAQ notes system backups; HSK 3.0 FAQ no longer says every level has its own lists (levels 7-9 share one advanced list); store buttons restyled so they do not imitate the official badges; language fixes in ar/de/fr/id/ja/ru/vi. -->
