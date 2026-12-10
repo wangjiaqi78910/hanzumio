@@ -29,8 +29,9 @@
       helpTitle: '怎么输入', note: '练习记录只保存在这个浏览器里，不会上传。',
       loading: '正在加载 HSK {lv} 的题目…', loadError: 'HSK {lv} 的题目加载失败，请检查网络后重试。', focusWord: '本题词',
       play: '朗读', autoPlay: '题目出现时自动朗读（有录音的句子）',
+      auto: '自动播放', autoStop: '停止', autoSec: '自动播放（只听：放录音，页面自己打字）', autoT1: '每句 1 遍', autoT2: '每句 2 遍', autoT3: '每句 3 遍', autoTLoop: '一直重复本句', autoLoop: '播完全部后从头循环', autoRound: '自动播放 · 第 {r}/{n} 遍', autoLooping: '自动播放 · 重复本句（第 {r} 遍）',
       help: [
-        '每道题是一句话：看它的意思，按词把中文写出来。句子来自 HSK 词汇的例句和一问一答，问句和答句是前后两道题，顶上的「上一题」就是它的上文。有录音的句子会自动朗读，按 Ctrl 或喇叭按钮可以重听。标点和数字已经填好，不用打。',
+        '每道题是一句话：看它的意思，按词把中文写出来。句子来自 HSK 词汇的例句和一问一答，问句和答句是前后两道题，顶上的「上一题」就是它的上文。有录音的句子会自动朗读，按 Ctrl 或喇叭按钮可以重听。标点和数字已经填好，不用打。只想听的话点「自动播放」：页面放录音、自己把答案打出来，每句一到三遍或一直重复，播完自动下一句；按任意键或点一下就停。',
         '拼音模式：像输入法一样只打字母就行，可以连着打（woshixuesheng），字母会自动分到后面的空格里，按空格也能跳到下一个词；在最后一个词按空格或回车提交。想练声调可以用数字标调，打 ni3 会变成 nǐ，轻声不用标；ü 用 v 打，lv4 会变成 lǜ；儿化 nar、naer、nar3 都行。提交后每个词下面会显示带声调的拼音。',
         '汉字模式：用电脑或手机自带的中文输入法。输入法选字时按的空格和回车留给输入法，不会跳词。一次打出好几个词也可以，多出来的字会自动排到后面的空格里。',
         '绿色是对的，黄色是拼音对了但声调不对，红色是写错或没写。按 Esc 可以看当前这个词的答案，提交后点「再练一遍」只重写错的词。觉得难可以在设置里打开提示或词卡。',
@@ -55,8 +56,9 @@
       helpTitle: 'How to type', note: 'Your progress is kept only in this browser and is never uploaded.',
       loading: 'Loading HSK {lv}…', loadError: 'Could not load HSK {lv}. Check your connection and try again.', focusWord: 'Word',
       play: 'Listen', autoPlay: 'Play the recording when a question appears (sentences that have one)',
+      auto: 'Auto play', autoStop: 'Stop', autoSec: 'Auto play (listen only: the recording plays and the page types the answer)', autoT1: '1× per sentence', autoT2: '2× per sentence', autoT3: '3× per sentence', autoTLoop: 'Repeat this sentence', autoLoop: 'Start over after the last sentence', autoRound: 'Auto play · {r}/{n}', autoLooping: 'Auto play · repeating ({r})',
       help: [
-        'Each question is one sentence: read its meaning and type the Chinese word by word. The sentences come from HSK vocabulary examples and short Q&As; a question and its answer are two consecutive items, and the “Previous” line at the top gives you the context. Sentences with a recording play automatically; press Ctrl or the speaker button to hear it again. Punctuation and numbers are filled in for you.',
+        'Each question is one sentence: read its meaning and type the Chinese word by word. The sentences come from HSK vocabulary examples and short Q&As; a question and its answer are two consecutive items, and the “Previous” line at the top gives you the context. Sentences with a recording play automatically; press Ctrl or the speaker button to hear it again. Punctuation and numbers are filled in for you. To just listen, press “Auto play”: the recording plays and the page types the answer itself, one to three times per sentence or on repeat, moving on by itself; any key or tap stops it.',
         'Pinyin mode: just type the letters, like in a Chinese input method. You can type straight through (woshixuesheng) and the letters flow into the next blanks, or press Space to move to the next word; on the last word, Space or Enter checks the answer. To practise tones, type them as numbers — ni3 becomes nǐ, neutral tones stay bare; type ü as v (lv4 → lǜ); erhua as nar, naer or nar3. After checking, the pinyin with tone marks is shown under every word.',
         'Hanzi mode: use the Chinese input method on your computer or phone. Space and Enter pressed while picking characters stay with the input method and never skip a word. You can type several words at once; extra characters flow into the next blanks.',
         'Green is right, amber means the pinyin is right but the tone is not, red is wrong or blank. Press Esc to see the answer for the current word. After checking, “Try again” clears only the words you missed. If it is too hard, turn on hints or word cards in Settings.',
@@ -81,8 +83,9 @@
       helpTitle: '입력 방법', note: '연습 기록은 이 브라우저에만 저장되며 업로드되지 않아요.',
       loading: 'HSK {lv} 문제를 불러오는 중…', loadError: 'HSK {lv} 문제를 불러오지 못했어요. 연결을 확인하고 다시 시도하세요.', focusWord: '단어',
       play: '듣기', autoPlay: '문제가 나오면 자동으로 녹음 재생 (녹음이 있는 문장)',
+      auto: '자동 재생', autoStop: '정지', autoSec: '자동 재생 (듣기만: 녹음이 나오고 페이지가 답을 입력해요)', autoT1: '문장마다 1번', autoT2: '문장마다 2번', autoT3: '문장마다 3번', autoTLoop: '이 문장 계속 반복', autoLoop: '마지막 문장 뒤 처음부터 반복', autoRound: '자동 재생 · {r}/{n}번째', autoLooping: '자동 재생 · 반복 중 ({r}번째)',
       help: [
-        '한 문제는 한 문장이에요. 뜻을 보고 중국어를 단어별로 입력하세요. 문장은 HSK 단어의 예문과 짧은 문답에서 가져왔고, 질문과 대답은 앞뒤 두 문제로 나와요. 맨 위의 ‘이전 문제’ 줄이 바로 앞 문맥이에요. 녹음이 있는 문장은 자동으로 재생되고, Ctrl이나 스피커 버튼으로 다시 들을 수 있어요. 문장 부호와 숫자는 미리 채워져 있어요.',
+        '한 문제는 한 문장이에요. 뜻을 보고 중국어를 단어별로 입력하세요. 문장은 HSK 단어의 예문과 짧은 문답에서 가져왔고, 질문과 대답은 앞뒤 두 문제로 나와요. 맨 위의 ‘이전 문제’ 줄이 바로 앞 문맥이에요. 녹음이 있는 문장은 자동으로 재생되고, Ctrl이나 스피커 버튼으로 다시 들을 수 있어요. 문장 부호와 숫자는 미리 채워져 있어요. 듣기만 하고 싶으면 ‘자동 재생’을 누르세요. 녹음이 나오고 페이지가 답을 직접 입력하며, 문장마다 1~3번 또는 계속 반복하고 자동으로 다음 문장으로 넘어가요. 아무 키나 누르거나 화면을 누르면 멈춰요.',
         '병음 모드: 중국어 입력기처럼 알파벳만 입력하면 돼요. 이어서 쳐도(woshixuesheng) 글자가 다음 빈칸으로 자동으로 넘어가고, 스페이스로 다음 단어로 갈 수도 있어요. 마지막 단어에서 스페이스나 엔터를 누르면 제출돼요. 성조를 연습하려면 숫자로 입력하세요. ni3을 치면 nǐ로 바뀌고, 경성은 숫자를 붙이지 않아요. ü는 v로 입력해요(lv4 → lǜ). 얼화는 nar, naer, nar3 모두 돼요. 제출하면 단어마다 성조가 표시된 병음이 보여요.',
         '한자 모드: 컴퓨터나 휴대폰의 중국어 입력기를 쓰세요. 글자를 고를 때 누르는 스페이스와 엔터는 입력기가 처리하므로 단어를 건너뛰지 않아요. 여러 단어를 한 번에 입력해도 남는 글자는 다음 빈칸으로 넘어가요.',
         '초록색은 정답, 노란색은 병음은 맞지만 성조가 틀린 것, 빨간색은 틀렸거나 비워 둔 단어예요. Esc를 누르면 지금 단어의 답을 볼 수 있어요. 제출한 뒤 ‘다시 하기’를 누르면 틀린 단어만 다시 써요. 어려우면 설정에서 힌트나 단어 카드를 켜 보세요.',
@@ -261,7 +264,7 @@
   function defaults() {
     const nav = ((navigator.languages && navigator.languages[0]) || navigator.language || 'en').toLowerCase();
     const ui = nav.startsWith('ko') ? 'ko' : nav.startsWith('zh') ? 'zh' : 'en';
-    return { ui, mean: ui === 'ko' ? 'ko' : 'en', mode: 'py', level: '1', onlyWrong: false, shuffle: false, toneReq: false, hint: 'cross', autoPlay: true };
+    return { ui, mean: ui === 'ko' ? 'ko' : 'en', mode: 'py', level: '1', onlyWrong: false, shuffle: false, toneReq: false, hint: 'cross', autoPlay: true, autoTimes: '1', autoLoop: false };
   }
   function sanitize(s) {
     const d = defaults();
@@ -276,12 +279,15 @@
       toneReq: s.toneReq === true,
       hint: pick(s.hint, ['none', 'cross', 'cards'], d.hint),
       autoPlay: s.autoPlay !== false,
+      autoTimes: pick(s.autoTimes, ['1', '2', '3', 'loop'], '1'),
+      autoLoop: s.autoLoop === true,
     };
   }
 
   // ---------- 状态 ----------
   const saved = load();
   const settings = sanitize(saved.settings || {});
+  let autoStartPending = false;
   // URL 参数可以预设（嵌入 App 的 WebView 时用）：?level=2&ui=ko&mean=ko&mode=py&hint=cards&tones=req&autoplay=0
   (() => {
     const q = new URLSearchParams(window.location.search);
@@ -294,6 +300,9 @@
     if (q.has('tones')) over.toneReq = q.get('tones') === 'req';
     if (q.has('autoplay')) over.autoPlay = !['0', 'off', 'false'].includes(q.get('autoplay'));
     if (q.has('shuffle')) over.shuffle = ['1', 'on', 'true'].includes(q.get('shuffle'));
+    if (q.has('autotimes')) over.autoTimes = q.get('autotimes');
+    if (q.has('autoloop')) over.autoLoop = ['1', 'on', 'true'].includes(q.get('autoloop'));
+    autoStartPending = q.has('auto') && ['1', 'on', 'true'].includes(q.get('auto'));
     if (Object.keys(over).length) Object.assign(settings, sanitize({ ...settings, ...over }));
   })();
   const results = saved.results && typeof saved.results === 'object' ? saved.results : {};
@@ -533,8 +542,10 @@
     renderPrev();
     renderActions();
     save();
-    if (focus && cur.items[0]) cur.items[0].el.focus({ preventScroll: true });
-    if (settings.autoPlay) play();
+    if (focus && cur.items[0] && !auto.active) cur.items[0].el.focus({ preventScroll: true });
+    if (settings.autoPlay && !auto.active) play();
+    renderAutoUi();
+    if (autoStartPending) { autoStartPending = false; autoStart(); }
   }
 
   function refreshPrompts() {
@@ -606,6 +617,7 @@
     $('btnRetry').hidden = typing;
     $('btnNext').hidden = typing;
     $('btnPrev').disabled = qi === 0;
+    $('btnAuto').hidden = false;
   }
 
   // ---------- 输入 ----------
@@ -772,7 +784,7 @@
     }
     const grades = items.map(grade);
     const allOk = grades.every(g => g === 'ok');
-    if (!cur.recorded) {
+    if (!cur.recorded && !auto.active) {
       results[cur.key] = allOk ? 'ok' : 'bad';
       cur.recorded = true;
       cur.firstOk = allOk;
@@ -911,8 +923,137 @@
     $('doneTitle').focus();
   }
 
+  // ---------- 自动播放：只听，页面自己打字 ----------
+  const auto = { active: false, token: 0, timer: null, round: 0 };
+  const AUTO_SPEED = 90;       // 每个字符的间隔（毫秒）
+  const wait = ms => new Promise(res => { auto.timer = setTimeout(res, ms); });
+
+  function playAndWait() {
+    return new Promise(res => {
+      if (!cur || !cur.audio) { res(); return; }
+      const a = cur.audio;
+      let done = false;
+      const finish = () => { if (done) return; done = true; a.removeEventListener('ended', finish); a.removeEventListener('error', finish); res(); };
+      a.addEventListener('ended', finish);
+      a.addEventListener('error', finish);
+      a.currentTime = 0;
+      a.play().catch(finish);
+      setTimeout(finish, 20000);
+    });
+  }
+
+  // 一个词要「打」的按键序列：拼音模式按学习者的打法 n i 3，汉字模式一个字一个字
+  function keysFor(w) {
+    if (settings.mode === 'hz') return [...w.hz];
+    const keys = [];
+    w.syl.forEach(s => {
+      if (s.er) { keys.push('r'); return; }
+      keys.push(...s.b.replace(/ü/g, 'v'));
+      if (s.t !== 5) keys.push(String(s.t));
+    });
+    return keys;
+  }
+
+  function resetForAuto() {
+    if (!cur) return;
+    if (cur.audio) cur.audio.pause();
+    state = 'typing';
+    lastGrades = null;
+    cur.items.forEach(it => {
+      it.slot.classList.remove('ok', 'tone', 'bad', 'shown', 'focus');
+      it.ans.textContent = '';
+      it.el.readOnly = false;
+      it.revealed = false;
+      it.el.value = '';
+    });
+    cur.lines.forEach(l => l.slots.classList.remove('checked'));
+    refreshSlotLabels();
+    $('focus').hidden = true;
+    refreshHints();
+    $('feedback').textContent = '';
+    $('feedback').classList.remove('good');
+    renderActions();
+  }
+
+  async function typeAnswer(token) {
+    for (let i = 0; i < cur.items.length; i++) {
+      const it = cur.items[i];
+      if (it.revealed) continue;
+      for (const ch of keysFor(it.w)) {
+        await wait(AUTO_SPEED);
+        if (token !== auto.token) return false;
+        it.el.value += ch;
+        handleInput(i);
+      }
+      await wait(AUTO_SPEED * 2);
+      if (token !== auto.token) return false;
+    }
+    return true;
+  }
+
+  async function autoRun() {
+    const token = auto.token;
+    const loopOne = settings.autoTimes === 'loop';
+    const times = loopOne ? Infinity : +settings.autoTimes;
+    for (let r = 1; r <= times; r++) {
+      if (token !== auto.token || !cur) return;
+      auto.round = r;
+      if (state !== 'typing' || cur.items.some(it => it.el.value)) resetForAuto();
+      $('feedback').textContent = loopOne ? t('autoLooping', { r }) : t('autoRound', { r, n: times });
+      const audioDone = playAndWait();
+      if (!(await typeAnswer(token))) return;
+      check();
+      $('feedback').textContent = `${$('feedback').textContent} · ${loopOne ? t('autoLooping', { r }) : t('autoRound', { r, n: times })}`;
+      await Promise.all([audioDone, wait(1600)]);
+      if (token !== auto.token) return;
+    }
+    await wait(500);
+    if (token !== auto.token) return;
+    if (qi < queue.length - 1) {
+      next();
+    } else if (settings.autoLoop && queue.length) {
+      leave();
+      qi = 0;
+      renderQuestion(false);
+    } else {
+      autoStop();
+      next();
+      return;
+    }
+    autoRun();
+  }
+
+  function autoStart() {
+    if (!cur || (state !== 'typing' && state !== 'checked')) return;
+    auto.active = true;
+    auto.token++;
+    document.body.classList.add('auto');
+    renderAutoUi();
+    autoRun();
+  }
+  function autoStop() {
+    if (!auto.active) return;
+    auto.active = false;
+    auto.token++;
+    clearTimeout(auto.timer);
+    document.body.classList.remove('auto');
+    renderAutoUi();
+  }
+  function renderAutoUi() {
+    const b = $('btnAuto');
+    b.classList.toggle('active', auto.active);
+    b.querySelector('span').textContent = auto.active ? t('autoStop') : t('auto');
+  }
+  $('btnAuto').addEventListener('click', () => { if (auto.active) autoStop(); else autoStart(); });
+  // 用户一动手就停：点空格、按键（Ctrl 重听除外）、点其他按钮
+  $('lines').addEventListener('pointerdown', () => autoStop());
+  ['btnSubmit', 'btnNext', 'btnSkip', 'btnPrev', 'btnRetry', 'btnReveal', 'btnRestart', 'btnPracticeWrong', 'btnShowAll', 'openSettings', 'levelTag']
+    .forEach(id => $(id).addEventListener('click', () => autoStop(), true));
+  document.querySelectorAll('#modeSeg button').forEach(b => b.addEventListener('click', () => autoStop(), true));
+
   // ---------- 键盘 ----------
   document.addEventListener('keydown', e => {
+    if (auto.active && e.key !== 'Control' && !e.isComposing) autoStop();
     if (e.isComposing || e.keyCode === 229 || dlg.open) return;
     if (e.key === 'Control') { if (!e.repeat) play(); return; }
     if (e.altKey || e.ctrlKey || e.metaKey) return;
@@ -1019,6 +1160,8 @@
     form.onlyWrong.checked = settings.onlyWrong;
     form.hint.value = settings.hint;
     form.autoPlay.checked = settings.autoPlay;
+    form.autoTimes.value = settings.autoTimes;
+    form.autoLoop.checked = settings.autoLoop;
     form.tone.value = settings.toneReq ? 'req' : 'opt';
     form.mean.value = settings.mean;
   }
@@ -1036,6 +1179,8 @@
     if (name === 'tone') settings.toneReq = form.tone.value === 'req';
     else if (name === 'hint') { settings.hint = form.hint.value; refreshHints(); }
     else if (name === 'autoPlay') settings.autoPlay = form.autoPlay.checked;
+    else if (name === 'autoTimes') settings.autoTimes = form.autoTimes.value;
+    else if (name === 'autoLoop') settings.autoLoop = form.autoLoop.checked;
     else if (name === 'mean') { settings.mean = form.mean.value; refreshAll(); }
     save();
   });

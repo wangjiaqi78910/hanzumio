@@ -82,6 +82,7 @@
 - **看答案**：Esc 作用于焦点所在空格，按钮作用于焦点所在（已看过则第一个没看过的）空格；填入答案（拼音模式填带调拼音如 nǐhǎo，汉字模式填汉字），该空格变只读、连打时字母会跳过它，焦点移到下一个未看答案的空格；提交时记为「看了答案」（红色、虚线下划线），整题记为答错。
 - **再练一遍**：清空所有不是「正确」的词（包括看了答案的，并恢复可编辑），焦点放在第一个错词。
 - **提示**三档：不提示 / 空格上方提示（拼音模式显示汉字、汉字模式显示拼音；默认）/ 词卡提示。
+- **自动播放（只听）**：按钮「自动播放」（操作行最右）。开始后：放这句的录音（有的话），同时页面自己把答案一字一字打进空格（拼音模式按学习者的打法 `n i 3` 演示实时变调，每个字符 90 ms，词与词之间停 180 ms；汉字模式一字一字），打完自动提交显示结果，等录音播完且至少 1.6 秒后进入下一遍。每句遍数由设置「自动播放」决定：1 / 2 / 3 遍，或「一直重复本句」；遍数播完自动到下一题（跳过、上一题等按钮不参与），最后一题后停止，勾选「播完全部后从头循环」则回到第一题继续。期间题面提示「自动播放 · 第 r/n 遍」，按钮变成红色「停止」，`body` 带 `auto` 类；自动播放的题**不写入对错记录**，也不抢焦点（手机上不弹键盘）。任何按键（Ctrl 重听除外）、点空格区域、点其他按钮或打开设置都会停止。设置项 `autoTimes`（"1" | "2" | "3" | "loop"，默认 "1"）、`autoLoop`（默认 false）保存在 settings 里。
 - **键盘**（组合输入期间、设置对话框打开、按住 Alt/Ctrl/Meta 时一律不处理）：答题中——Enter：在任何空格里都提交（不只是最后一个词）；Space：跳到下一个空格（即使它已看答案），在最后一个空格上提交；Backspace：空格为空或只读时回到上一个空格；←：光标在最前时回到上一个空格；→：光标在最后时去下一个空格（光标放最前）；Esc：看当前空格的答案；Ctrl 单独按（不连发）：任何时候重听录音。提交后——Enter 或 Space（焦点在空格里或页面上）：下一题。手机键盘没有 keydown，空格靠输入内容里出现空白来处理（见连打规则）。
 - **本地记录**：`localStorage["hanzumio-typing-v3"]` 是一个 JSON：
 
@@ -105,7 +106,7 @@
 
 ## 5. 两种接入方式
 
-**A. WebView 嵌入（最快）**：App 内打开托管的 `typing.html`（合并到 `main` 后由 GitHub Pages 发布）。URL 参数可以预设界面：`typing.html?level=2&ui=ko&mean=ko&mode=py&hint=cards&tones=req&autoplay=0&shuffle=1`。规则：level 取 1–6 或原样写 `7-9`；ui：zh/en/ko；mean：en/ko；mode：py/hz；hint：none/cross/cards；tones 只有 `req` 是必须写、其他都是可不写；autoplay 取 0/off/false 为关、其他为开；shuffle 取 1/on/true 为开、其他为关；没有「只练错题」参数。非法值不会沿用已保存的设置，而是退回默认值（`level=8` → 1，`hint=x` → cross）。参数会写进该 WebView 的设置，之后不带参数打开也保持。缺点：练习记录在 WebView 的 localStorage 里，与 App 数据不互通；离线需要自己缓存数据和录音。
+**A. WebView 嵌入（最快）**：App 内打开托管的 `typing.html`（合并到 `main` 后由 GitHub Pages 发布）。URL 参数可以预设界面：`typing.html?level=2&ui=ko&mean=ko&mode=py&hint=cards&tones=req&autoplay=0&shuffle=1&auto=1&autotimes=2&autoloop=1`。规则：level 取 1–6 或原样写 `7-9`；ui：zh/en/ko；mean：en/ko；mode：py/hz；hint：none/cross/cards；tones 只有 `req` 是必须写、其他都是可不写；autoplay 取 0/off/false 为关、其他为开；shuffle 取 1/on/true 为开、其他为关；`auto=1` 在第一道题显示后直接开始自动播放（只听模式），`autotimes`（1/2/3/loop）和 `autoloop`（1/on/true）设定遍数和是否从头循环；没有「只练错题」参数。非法值不会沿用已保存的设置，而是退回默认值（`level=8` → 1，`hint=x` → cross）。参数会写进该 WebView 的设置，之后不带参数打开也保持。缺点：练习记录在 WebView 的 localStorage 里，与 App 数据不互通；离线需要自己缓存数据和录音。
 
 **B. 原生实现（Flutter）**：
 1. 读取 `typing-data/hsk*.js`（随包内置或下载），按第 2 节解析成 JSON。
